@@ -87,7 +87,7 @@ bun run dev        # run from source, reloads on change
 bun run start      # run from source
 ```
 
-Release binaries for `linux-x64`, `linux-arm64` and `darwin-arm64` are built by the release workflow when a `v*` tag is pushed. No tag has been published yet, so build from source for now.
+Release binaries for `linux-x64`, `linux-arm64` and `darwin-arm64` are built when a `v*` tag is pushed and attached to that tag's GitHub release (marked pre-release), with a `SHA256SUMS` file. Run `chmod +x` on the download. No tag has been published yet, so build from source for now.
 
 Reduced motion for the decorative animation: `SYNCWEAVE_REDUCED_MOTION=1`.
 
